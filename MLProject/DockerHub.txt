@@ -1,0 +1,6 @@
+Isi file ini dengan tautan Docker Hub jika kamu mengejar kriteria advanced.
+Contoh: https://hub.docker.com/r/username/customer-segmentation
+
+Untuk advanced, jalankan:
+mlflow models build-docker -m runs:/<RUN_ID>/model -n username/customer-segmentation
+docker push username/customer-segmentation
